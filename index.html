@@ -129,6 +129,14 @@
   .hlist a{color:var(--gold-deep);text-decoration:none}
   .hlist a:hover{text-decoration:underline}
 
+  .faq-item{background:var(--card);border:1px solid var(--gold-line);border-radius:12px;padding:20px 24px;margin:14px 0;box-shadow:var(--shadow)}
+  .faq-q{font-family:var(--serif);font-size:19px;color:var(--ink);margin:0 0 8px}
+  .faq-a{font-size:16px;color:var(--body);margin:0}
+  .faq-a .kbd{font-family:var(--sans);font-weight:600;font-size:14px;color:var(--ink);background:var(--gold-soft);padding:1px 7px;border-radius:5px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+  .faq-a a{color:var(--gold-deep)}
+  .faq-a ol{margin:10px 0 0;padding-left:22px}
+  .faq-a ol li{margin:6px 0}
+
   .body-copy{font-size:16.5px;color:var(--body);margin-bottom:16px}
 
   /* lightbox */
@@ -297,6 +305,26 @@
   <div class="closing">
     <p class="big"><strong>Press play, and enjoy.</strong></p>
     <p>New questions are waiting for you.</p>
+  </div>
+
+  <h2><em>Common questions</em></h2>
+
+  <div class="faq-item">
+    <p class="faq-q">Where are the earlier episodes?</p>
+    <div class="faq-a">Most podcast apps show only the newest episodes at first, and they hide the ones you have already played. To see every episode:
+      <ol>
+        <li>Open <span class="kbd">Latest Episodes</span> for the show.</li>
+        <li>Click the three-dot button (<span class="kbd">&middot;&middot;&middot;</span>) in the top right corner.</li>
+        <li>Choose <span class="kbd">All</span>.</li>
+        <li>To see the ones you have already listened to as well, turn off <span class="kbd">Hide Played Episodes</span>.</li>
+      </ol>
+      <button class="shot"><img src="shots/faq_episodes.png" alt="A podcast app's Latest Episodes with the three-dot menu open, showing All selected and Hide Played Episodes" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>Enlarge</span></button>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <p class="faq-q">I haven't received my access email.</p>
+    <div class="faq-a">It comes from HelloAudio with the subject <span class="kbd">Your audio access: Level 5 Mentoring Daily Quantum Questions</span>. Check your spam and promotions folders first. If it has been more than a week and you still can't find it, email <a href="mailto:support@level5mentoring.com">support@level5mentoring.com</a> and include the email address you signed up with, and we will resend it.</div>
   </div>
 
   <h2><em>More help</em></h2>
