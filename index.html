@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Your Daily Quantum Questions</title>
-<meta name="claude:search" content="The lesson page for the Level 5 Quantum Questions daily podcast: a warm welcome, a link to a one-minute walkthrough video, and an interactive step-by-step guide with screenshots for subscribing in Apple Podcasts or any other app via RSS. Readers pick their app in tabs, follow numbered steps they can tick off, and enlarge each screenshot. Gold and deep-purple Georgia styling. A course lesson and setup walkthrough.">
+<meta name="claude:search" content="The lesson page for the Level 5 Quantum Questions daily podcast: a warm welcome, a link to a one-minute walkthrough video, and an interactive step-by-step guide with screenshots for subscribing in Apple Podcasts, YouTube Music, or any other app via RSS. Readers pick their app in tabs, follow numbered steps they can tick off, and enlarge each screenshot. Gold and deep-purple Georgia styling. A course lesson and setup walkthrough.">
 <style>
   :root{
     --gold:#c5982a;
@@ -65,6 +65,7 @@
   .tab .tlogo svg{width:18px;height:18px}
   .logo-apple{background:linear-gradient(145deg,#b14ad8,#6e3bd1)}
   .logo-rss{background:linear-gradient(145deg,#f3a63c,#e07d1f)}
+  .logo-ytm{background:linear-gradient(145deg,#ff5a5a,#e02424)}
   .tab .sub{display:block;font-weight:400;font-size:12px;color:var(--muted);margin-top:1px}
 
   .tabpanel{display:none}
@@ -163,6 +164,10 @@
       <span class="tlogo logo-apple"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="13.5" r="1.9"/><path d="M8.7 18.5c.5-2 1-3 3.3-3s2.8 1 3.3 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M7 15.2A6.3 6.3 0 0 1 12 5.3a6.3 6.3 0 0 1 5 9.9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
       <span>Apple Podcasts<span class="sub">iPhone, iPad, or Mac</span></span>
     </button>
+    <button class="tab" data-tab="ytm">
+      <span class="tlogo logo-ytm"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/><path d="M10 8.5l6 3.5-6 3.5z" fill="#fff"/></svg></span>
+      <span>YouTube Music<span class="sub">RSS, set up by hand</span></span>
+    </button>
     <button class="tab" data-tab="rss">
       <span class="tlogo logo-rss"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="6.2" cy="17.8" r="2.2"/><path d="M4 11a9 9 0 0 1 9 9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M4 5a15 15 0 0 1 15 15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span>
       <span>Any other app<span class="sub">Add by RSS link</span></span>
@@ -229,6 +234,32 @@
         </div></div>
     </div>
     <div class="done-banner"><div class="star">&#127881;</div><h4>You're all set</h4><p>Your podcast is in your app now. New episodes arrive on their own.</p></div>
+  </div>
+
+  <!-- YOUTUBE MUSIC -->
+  <div class="tabpanel" id="tab-ytm">
+    <div class="progress"><div class="row"><span class="label">Your progress</span><span class="count"><span class="done-count">0</span> of <span class="total"></span></span></div><div class="track"><div class="fill"></div></div></div>
+    <div class="steps">
+      <div class="step" data-i="1"><div class="step-head"><span class="num">1</span><h3>Open the welcome email and tap Start Listening</h3><button class="tick" aria-label="Mark done"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></button></div>
+        <div class="step-body">In the email we sent you, find the button that says <span class="kbd">Start Listening</span> and tap it.</div></div>
+      <div class="step" data-i="2"><div class="step-head"><span class="num">2</span><h3>Copy the RSS feed</h3><button class="tick" aria-label="Mark done"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></button></div>
+        <div class="step-body">On the listening page, select <span class="kbd">RSS Feed</span>, then tap <span class="kbd">Click here to copy the RSS feed</span>.
+          <div class="tip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg><span>You can tap <b>YouTube Music</b> on the listening page to try the quick way first. If the show doesn't appear, add it by hand with the steps below.</span></div>
+        </div></div>
+      <div class="step" data-i="3"><div class="step-head"><span class="num">3</span><h3>Open your Library in YouTube Music</h3><button class="tick" aria-label="Mark done"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></button></div>
+        <div class="step-body">In the YouTube Music app, go to <span class="kbd">Library</span>, then <span class="kbd">Podcasts</span>.
+          <div class="tip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg><span>Sign in with an adult (18+) account first. A free account is fine for listening.</span></div>
+        </div></div>
+      <div class="step" data-i="4"><div class="step-head"><span class="num">4</span><h3>Add a podcast by RSS</h3><button class="tick" aria-label="Mark done"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></button></div>
+        <div class="step-body">Tap <span class="kbd">Add podcast</span> in the bottom right corner, choose the <span class="kbd">RSS</span> option, and accept the short disclaimer.</div></div>
+      <div class="step" data-i="5"><div class="step-head"><span class="num">5</span><h3>Paste the feed and add it</h3><button class="tick" aria-label="Mark done"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></button></div>
+        <div class="step-body">Paste the link you copied in step 2 into the box, then tap <span class="kbd">Add</span>.
+          <div class="tip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg><span><b>To paste:</b> press and hold inside the box until <b style="color:var(--ink)">Paste</b> appears, then tap it.</span></div>
+        </div></div>
+      <div class="step" data-i="6"><div class="step-head"><span class="num">6</span><h3>Give it a few minutes</h3><button class="tick" aria-label="Mark done"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></button></div>
+        <div class="step-body">Your episodes land in your Library. YouTube Music can be a little slow with private feeds, and may need a second try &mdash; if it doesn't show at first, wait a moment and add it once more.</div></div>
+    </div>
+    <div class="done-banner"><div class="star">&#127881;</div><h4>You're all set</h4><p>Your podcast is in YouTube Music now, on any device where you're signed in. New episodes arrive on their own.</p></div>
   </div>
 
   <h2><em>Can't find your link</em></h2>
