@@ -348,6 +348,16 @@
   lb.addEventListener('click',closeLb);
   document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeLb(); });
 
+  // report height to a host page (e.g. GHL lesson) so an embedding iframe can auto-size
+  function reportHeight(){
+    var h=Math.max(document.documentElement.scrollHeight, document.body.scrollHeight);
+    try{ parent.postMessage({type:'pg-height', height:h}, '*'); }catch(e){}
+  }
+  window.addEventListener('load', reportHeight);
+  window.addEventListener('hashchange', function(){ setTimeout(reportHeight, 60); });
+  if('ResizeObserver' in window){ new ResizeObserver(reportHeight).observe(document.body); }
+  setTimeout(reportHeight, 400);
+
   show(current());
 })();
 </script>
